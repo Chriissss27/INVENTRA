@@ -62,8 +62,6 @@ Este archivo es una plantilla y no contiene las credenciales reales.
 
 ## Desarrollado por
 
-## Desarrollado por
-
 - Nombre: Chris Lauri Marte Beltrán
 - Matrícula: 2025-1113
 - Carrera: Desarrollo de Software
